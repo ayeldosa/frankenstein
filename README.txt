@@ -1,8 +1,2 @@
-FRANKENSTEIN v3 — POCKET MONSTER
-1. Create a public GitHub repository (do not upload personal records).
-2. Upload the CONTENTS of this folder to its root.
-3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
-4. Open the published HTTPS URL in Safari on iPhone.
-5. Share > Add to Home Screen (Open as Web App if offered).
-6. Open the installed app online and wait for the offline-ready message. Test airplane mode.
-Progress is local to each browser/app. No account or automatic sync. iOS can evict stored data.
+FRANKENSTEIN v5 — Academic Command Center
+Extract all files into existing GitHub Pages repository root, replacing index.html and sw.js. git add .; git commit -m "Add Statistics"; git push. Same origin preserves franken-v2 ADS data. Statistics uses franken-statistics-v5. Offline after first successful load. HTML opens directly as well. No cloud sync or external AI.
