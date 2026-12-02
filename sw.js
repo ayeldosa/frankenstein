@@ -1,5 +1,4 @@
-const CACHE='frankenstein-v5-academic';
-const ASSETS=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-180.png'];
+const CACHE='frankenstein-v4.1-db';const ASSETS=['./index.html','./statistics-v5.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-180.png','./db-practice.sql'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('frankenstein-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match('./index.html')));return}e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));});
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;const u=new URL(e.request.url); if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(async()=>await caches.match(e.request,{ignoreSearch:true})||await caches.match(u.pathname.endsWith('/statistics-v5.html')?'./statistics-v5.html':'./index.html')));return}e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));});

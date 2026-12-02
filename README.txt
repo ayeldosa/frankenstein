@@ -1,2 +1,5 @@
-FRANKENSTEIN v5 — Academic Command Center
-Extract all files into existing GitHub Pages repository root, replacing index.html and sw.js. git add .; git commit -m "Add Statistics"; git push. Same origin preserves franken-v2 ADS data. Statistics uses franken-statistics-v5. Offline after first successful load. HTML opens directly as well. No cloud sync or external AI.
+FRANKENSTEIN v4.1 – ADS + Databases Endterm (lightweight)
+index.html: original ADS v4 with appended Databases module. statistics-v5.html: optional original v5 archive (same origin preserves its localStorage). No backend or API keys.
+Run locally: python -m http.server 8000, then http://localhost:8000. Or deploy archive files to the existing GitHub Pages root after backup. Existing progress on the same origin remains under its original keys; DB uses franken-db-v41. Different origins/browsers do not share storage. Export backup from the new DB dashboard before updating. DB exam settings are training defaults, not verified official format.
+SQL workspace: copy the setup script into pgAdmin in a dedicated test database; run real SQL there. Browser demonstrations are explicit educational simulations, not PostgreSQL execution. No PGlite bundled.
+Materials: Lecture__9.pptx (title says Lecture 7), Lecture10.pptx, Lecture_11.pptx, Lecture_12.pptx, Lecture13.pptx, Lecture 14.pptx, Syllabus Databases 2026.docx. Advanced SQL topics not in slides marked supplements. No actual lab statements supplied.
